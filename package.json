@@ -1,0 +1,37 @@
+{
+  "name": "magpie-apikey-casa",
+  "version": "0.1.0",
+  "description": "Magpie provider plugin for 大肥鱼 (apikey.casa) with persistent browser login, automatic token refresh, model catalog, balance tracking, and daily auto check-in.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "apikey-casa",
+    "sub2api",
+    "checkin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yxr1995-maker/magpie-apikey-casa.git"
+  },
+  "homepage": "https://github.com/yxr1995-maker/magpie-apikey-casa#readme",
+  "bugs": {
+    "url": "https://github.com/yxr1995-maker/magpie-apikey-casa/issues"
+  },
+  "magpie": {
+    "maxConcurrency": 4
+  }
+}
